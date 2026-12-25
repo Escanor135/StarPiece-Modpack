@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "starpiece-1-16",
+      "name": "StarPiece 1.16"
+    }
+  ]
+}
