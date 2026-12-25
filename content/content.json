@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T05:11:39.016Z",
+  "updatedAt": "2026-12-25T09:23:07.405Z",
   "announcement": "",
   "news": [],
   "bounties": [],
@@ -20,10 +20,5 @@
     "website": "",
     "rules": ""
   },
-  "servers": [
-    {
-      "name": "StarPiece 1.16",
-      "address": ""
-    }
-  ]
+  "servers": []
 }
