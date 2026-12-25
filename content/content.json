@@ -1,15 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T04:43:14.671Z",
+  "updatedAt": "2026-12-25T05:11:39.016Z",
   "announcement": "",
   "news": [],
-  "bounties": [
-    {
-      "name": "Melvin_125",
-      "crew": "",
-      "bounty": 100
-    }
-  ],
+  "bounties": [],
   "media": {
     "trailer": "",
     "gallery": [],
@@ -26,5 +20,10 @@
     "website": "",
     "rules": ""
   },
-  "servers": []
+  "servers": [
+    {
+      "name": "StarPiece 1.16",
+      "address": ""
+    }
+  ]
 }
