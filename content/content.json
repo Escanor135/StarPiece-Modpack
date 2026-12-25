@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T10:20:49.636Z",
+  "updatedAt": "2026-12-25T10:38:40.455Z",
   "announcement": "",
   "news": [],
   "bounties": [],
@@ -20,5 +20,12 @@
     "website": "",
     "rules": ""
   },
-  "servers": []
+  "servers": [],
+  "multiplayer": [
+    {
+      "name": "StarPiece",
+      "address": "localhost",
+      "server": "starpiece-1-16"
+    }
+  ]
 }
