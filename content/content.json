@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-25T04:43:14.671Z",
+  "announcement": "",
+  "news": [],
+  "bounties": [
+    {
+      "name": "Melvin_125",
+      "crew": "",
+      "bounty": 100
+    }
+  ],
+  "media": {
+    "trailer": "",
+    "gallery": [],
+    "links": []
+  },
+  "newsletter": {
+    "title": "",
+    "date": "",
+    "body": ""
+  },
+  "links": {
+    "discord": "",
+    "store": "",
+    "website": "",
+    "rules": ""
+  },
+  "servers": []
+}
